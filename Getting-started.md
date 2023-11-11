@@ -3,6 +3,8 @@ In the steps below, you should substitute the example path `D:\macroquest` for y
 ## 1. MacroQuest
 A recent enough MacroQuest build (Nov 9, 2023 release or newer), from [MacroQuest releases](https://github.com/macroquest/macroquest/releases) and required dependencies for it (https://aka.ms/vs/17/release/vc_redist.x86.exe).
 
+Make sure MacroQuest is started before proceeding.
+
 ## 2. Meshes (optional)
 Meshes for MQ2Nav. Can be downloaded from https://mqmesh.com/ and should be extracted to `D:\macroquest\resources\MQ2Nav`.
 
