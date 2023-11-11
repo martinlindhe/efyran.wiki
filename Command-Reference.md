@@ -151,6 +151,9 @@
 /tongues                    - reports quest status for GoD Discord Skin Samples
 /coaaugs                    - reports missing CoA auguments
 /lucidshards                - reports missing Lucid shards
+
+/listtasks                  - lists all active tasks
+/hastask <name>
 ```
 
 
