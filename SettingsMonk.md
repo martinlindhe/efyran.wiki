@@ -8,7 +8,7 @@ return {
         },
     },
     assist = {
-        type = "Melee",
+        type = "melee",
         engage_at = 98,
         abilities = {
             "Round Kick",
