@@ -25,7 +25,6 @@ return {
         },
     },
     assist = {
-        type = "Melee",
         engage_at = 98,
         nukes = {
             main = {
