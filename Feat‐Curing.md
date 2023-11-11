@@ -1,3 +1,8 @@
+```
+/rc                         - use radiant cure
+/counters                   - report debuff counters
+```
+
 ## Auto cure
 
 Each group needs a curer, and toons will auto beg for cures. This allows for zero-setup auto curing.
