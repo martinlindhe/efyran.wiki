@@ -87,6 +87,7 @@
 /lootmycorpse               - loot your corpse
 /lootallcorpses             - tell peers to loot their corpse
 /usecorpsesummoner          - summon corpse in guild lobby
+/consentme                  - tell peers to consent me
 ```
 
 
