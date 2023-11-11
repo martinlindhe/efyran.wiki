@@ -124,6 +124,16 @@
 /sort, /sortall             - sorts loot listed in Tradeskills.ini (move between peers)
 ```
 
+
+## Leveling
+```
+/plon <pct>, /ploff         - toggle PL mode
+
+/train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
+```
+
+
+
 ## Exiting
 ```
 /exitme, /exitall           - instantly exit
@@ -167,18 +177,3 @@
 /listtasks                  - lists all active tasks
 /hastask <name>
 ```
-
-
-
-
-
-## XXX UNSORTED
-```
-/plon <pct>, /ploff         - toggle PL mode
-
-/train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
-```
-
-
-
-TODO document the remaining commands
