@@ -2,6 +2,9 @@
 
 ```
 /buffon, /buffoff           - toggle auto buffing
+/buffit                     - buff target
+/dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
+/dropinvis                  - drop invisibility on all peers in zone
 ```
 
 # How auto buffing works
