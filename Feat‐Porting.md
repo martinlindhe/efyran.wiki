@@ -4,4 +4,5 @@
 /secondaryrecall            - WIZ/DRU: port to secondary bind
 /aetl                       - WIZ: cast AE TL spell
 /cohgroup                   - MAG: summon their group with Call of the Hero
+/bindgroup, /bindall        - binds group members using Bind Affinity
 ```
