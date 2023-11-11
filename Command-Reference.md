@@ -2,23 +2,23 @@
 ## Command Reference
 
 ```
+
+### Assisting
 /assiston <filter>          - tell peers to kill current target
 /assiston ${Target.ID} <filter> - tell peers to kill spawn by ID
 /backoff <filter>           - call off assist
-/pbaeon                     - start PBAE
-/pbaeoff                    - stop PBAE
+
 /spellset <name>            - switch currently used spell set. default set is called "main"
 
 /quickburns
 /longburns
 /fullburns
 
-/mana                       - tell peers to report mana %
-/weight                     - tell peers to report current weight
-/food                       - tell peers to report food & drink status
-/restock                    - tell peers to restock food & drink from nearby merchant
+## PBAE
+/pbaeon                     - start PBAE
+/pbaeoff                    - stop PBAE
 
-## Following related
+## Following
 /followon <filter>          - tell peers to follow you
 /followoff                  - tell peers to stop
 /movetome                   - tell peers to move to your location
@@ -30,6 +30,14 @@
 /gotflag                    - reports peers who got character flag
 /noflag                     - reports peers who did not get character flag
 /bark <text>                - have all peers say <text> to targeted NPC
+
+
+/mana                       - tell peers to report mana %
+/weight                     - tell peers to report current weight
+/food                       - tell peers to report food & drink status
+/restock                    - tell peers to restock food & drink from nearby merchant
+
+
 
 /circleme                   - line up peers in a circle around you
 
