@@ -2,7 +2,6 @@
 
 ```lua
 return {
-    forage = true,
     gems = {
         ["rng_heal"] = 1,
 
