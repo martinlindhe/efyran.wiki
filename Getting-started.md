@@ -48,4 +48,4 @@ Add some socials to simplify control:
 /hotbutton BACKOFF 18 /backoff
 ```
 
-See [Command Reference] for more commands.
+See [Command Reference](Command-Reference) for more commands.
