@@ -39,6 +39,15 @@
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
 
 
+## Porting
+
+/gate                       - tell peer to cast the Gate spell
+/teleportbind               - WIZ: port group to bind point using "Teleport Bind" AA
+/secondaryrecall            - WIZ/DRU: port to secondary bind
+/cohgroup                   - MAG: summon their group with Call of the Hero
+
+
+
 ## Inventory management
 /restock                    - tell peers to restock food & drink from nearby merchant
 /findslot <name> <filter>   - reports equipped inventory slot (eg /findslot face /only|plate chain)
@@ -65,7 +74,6 @@
 
 /circleme                   - line up peers in a circle around you
 
-/cohgroup                   - let current mage summon their group with Call of the Hero
 
 
 /medon, /medoff             - toggle auto med
@@ -78,10 +86,6 @@
 
 /playmelody <name>          - bards: play specific song set. default name is "general"
 /playmelody off             - stop melodies
-
-/gate                       - tell peer to cast the Gate spell
-/teleportbind               - WIZ: port group to bind point using "Teleport Bind" AA
-/secondaryrecall            - WIZ/DRU: port to secondary bind
 
 
 /missingskills              - report untrained skills
