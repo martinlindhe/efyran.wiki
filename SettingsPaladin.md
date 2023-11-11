@@ -1,4 +1,4 @@
-## Level 30 Paladin example
+## Level 30 Paladin example (Kunark era)
 
 ```lua
 return {
