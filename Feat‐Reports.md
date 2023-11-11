@@ -18,7 +18,7 @@ Various commands that tell all connected peers to report status.
 /factionsall                - tell all peers to report faction
 
 /missingskills              - report untrained skills
-/missingspells              - report missing spells (total or by expansion)
+/missingspells <expac>      - report missing spells (total or by expansion)
 
 /mgbready                   - reports if MGB is ready to use
 /count                      - report peer status (out of range or not in zone)
