@@ -4,4 +4,10 @@ Efyran (ee-fy-ran) is a [MacroQuest](https://github.com/macroquest/macroquest/re
 
 The main use for efyran is to simplify the playing Everquest using very many bots.
 
-Find us on Discord: https://discord.gg/SrxvtrCz
+## Start here
+
+Head over to the [[getting started|Getting started]] guide.
+
+## Help, I'm stuck!
+
+Chat with us on Discord: https://discord.gg/SrxvtrCz
