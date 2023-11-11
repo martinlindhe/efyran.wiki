@@ -2,7 +2,7 @@ Welcome to the efyran wiki!
 
 Efyran (*ee-fey-ran*) is a [MacroQuest](https://github.com/macroquest/macroquest/releases) multiboxing script written in Lua.
 
-The main use for efyran is to simplify the playing Everquest using very many bots.
+The main use for efyran is to simplify the playing Everquest with very many characters at once.
 
 ## Start here
 
