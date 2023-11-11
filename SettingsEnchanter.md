@@ -20,7 +20,7 @@ return {
     assist = {
         nukes = {
             main = {
-                "enc_magic_nuke/MaxHP|90/NoAggro/MinMana|50/Delay|10",
+                "enc_magic_nuke/MaxHP|90/NoAggro/MinMana|50/Delay|6",
             },
         },
         debuffs = {
