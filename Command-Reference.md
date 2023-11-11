@@ -7,6 +7,7 @@
 /longburns
 /fullburns
 /spellset <name>            - switch currently used spell set. default set is called "main"
+/weaponset <name>           - switch to named weapon set
 ```
 
 ## Buffs
@@ -173,7 +174,7 @@
 
 
 
-/weaponset <name>           - switch to named weapon set
+
 
 
 /campall                    - camp all peers to desktop
