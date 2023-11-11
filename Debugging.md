@@ -8,6 +8,9 @@ This value defaults to false and is not remembered across sessions.
 If you want to permanently enable debugging, you need to add a per-character setting:
 
 ```lua
-local settings = { }
-settings.debug = true -- enable debug logging for this peer
+return {
+    debug = true, -- enable debug logging for this peer
+
+    ...[snip]...
+}
 ```
