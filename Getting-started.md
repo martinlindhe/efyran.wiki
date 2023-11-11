@@ -22,3 +22,5 @@ An initial config file for the current character will be created in `D:\macroque
 You may want to start by looking over this config file.
 
 Hint: To reload the config file, run `/e4` (or `/e4all` for all characters).
+
+![efyran_started](https://github.com/martinlindhe/efyran/assets/181531/2063ea32-50da-4ca3-8b83-9d75a34be18d)
