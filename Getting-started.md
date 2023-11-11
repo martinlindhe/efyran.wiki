@@ -36,3 +36,16 @@ You can find class-specific config examples and more information in the followin
 [Paladin](SettingsPaladin)
 [Rogue](SettingsRogue)
 [Wizard](SettingsWizard)
+
+## 6. Moving around
+
+Add some socials to simplify control:
+
+```
+/hotbutton FOLLOW 18 /followon
+/hotbutton STOP 18 /followoff
+/hotbutton KILL 13 /assiston
+/hotbutton BACKOFF 18 /backoff
+```
+
+See [Command Reference](https://github.com/martinlindhe/efyran/wiki/Command-Reference) for more commands.
