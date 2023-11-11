@@ -13,7 +13,7 @@ return {
         abilities = {
             "Round Kick",
             "Tiger Claw",
-            "Feign Death/PctAggro|95|HealPct|70",
+            "Feign Death/PctAggro|95",
         },
     },
 }
