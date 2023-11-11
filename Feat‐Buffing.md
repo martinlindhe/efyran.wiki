@@ -1,3 +1,9 @@
+# Commands
+
+```
+/buffon, /buffoff           - toggle auto buffing
+```
+
 # How auto buffing works
 
 efyran implements auto-buffing based on class templates, with the ability to override the template on a character-by-character basis.
