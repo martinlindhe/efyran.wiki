@@ -96,7 +96,6 @@
 
 ## Spells and songs
 ```
-
 /medon, /medoff             - toggle auto med
 
 /dpw                        - MAG: distribute pet weapons
@@ -107,7 +106,6 @@
 /wordheal                   - CLR: cast word heal (group heal with cure effect)
 
 /scribe <maxLevel>          - scribes all spells in inventory, or purchases all spells you miss from open merchant up to maxLevel
-
 ```
 
 
