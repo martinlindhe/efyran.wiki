@@ -30,4 +30,5 @@ You can find class-specific config examples and more information in the followin
 [[Settings - Bard]]
 [[Settings - Cleric]]
 [[Settings - Paladin]]
+[[Settings - Rogue]]
 [[Settings - Wizard]]
