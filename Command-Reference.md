@@ -40,6 +40,9 @@
 /movetome                   - tell peers to move to your location
 /clickit                    - click a "door" object to zone
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
+
+/shrinkgroup                - shrink group members shrink spells/clickies
+/shrinkall                  - tell all to shrink their groups
 ```
 
 
@@ -148,8 +151,6 @@
 /listtasks                  - lists all active tasks
 /hastask <name>
 
-/shrinkgroup                - shrink group members shrink spells/clickies
-/shrinkall                  - tell all to shrink their groups
 
 
 
