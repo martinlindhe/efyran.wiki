@@ -16,7 +16,7 @@
 /buffit                     - buff target
 /dropbuff <name>            - drop buff from all peers in zone, partial buff name match
 /dropbuff all               - drop all buffs
-/dropinvis                  - drop invisibility on all peers in zone
+/dropinvis                  - drop invisibility on all
 ```
 
 ### Interact
