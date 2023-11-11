@@ -168,19 +168,7 @@
 /plon <pct>, /ploff         - toggle PL mode
 
 
-
-/listtasks                  - lists all active tasks
-/hastask <name>
-
-
-
-
-
-
-
-
-
-/campall                    - camp all peers to desktop
+/campall                    - camp all to desktop
 
 /train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
 /combineit                  - tradeskill: autocombine (uses new tradeskill window)
