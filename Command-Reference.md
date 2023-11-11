@@ -10,7 +10,6 @@
 /quickburns
 /longburns
 /fullburns
-
 /spellset <name>            - switch currently used spell set. default set is called "main"
 
 
@@ -19,6 +18,7 @@
 /buffit                     - buff target
 /dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
 /dropinvis                  - drop invisibility on all peers in zone
+
 
 ### Interacting
 /hailit                     - hail/talk to nearby NPC
@@ -29,7 +29,6 @@
 ## PBAE
 /pbaeon                     - start PBAE
 /pbaeoff                    - stop PBAE
-
 
 
 ## Following
@@ -54,26 +53,20 @@
 /fdi <name> <filter>        - find item by partial name and optional filter (eg /fdi crystal /only|ROG)
 /fmi <name> <filter>        - find missing item by item name (all peers who lack an item)
 /fmid <id>                  - find missing item by item ID (eg. for 'Shard of Dark Matter')
-
 /listclickies               - lists every clickie on current toon
 /reportclickies <filter>    - report detected auto clickes on current toon
 
-## Group and Raid management
 
+## Group and Raid management
 /recallgroup <name>         - recalls a group/raid formation
 /disbandall                 - disband all peers from group/raids
-
-
-
 
 
 ## Corpse recovery
 /gathercorpses              - summon nearby corpses into a pile
 /naked                      - reports naked peers
-
 /rezit                      - rez target
 /aerez                      - perform ae rez
-
 /lootmycorpse               - loot your corpse
 /lootallcorpses             - tell peers to loot their corpse
 /usecorpsesummoner          - summon corpse in guild lobby
@@ -86,17 +79,32 @@
 
 
 
-
-
-
-
-
+## Reports
 /gotflag                    - reports peers who got character flag
 /noflag                     - reports peers who did not get character flag
 
-/mana                       - tell peers to report mana %
-/weight                     - tell peers to report current weight
-/food                       - tell peers to report food & drink status
+/mana                       - report mana %
+/weight                     - report current weight
+/food                       - report food & drink status (also see `/restock`)
+/coins                      - reports coin on all peers
+/languages                  - report language skills for all peers
+
+/wornaugs                   - reports all worn augs and total hp/mana/endurance/ac
+
+/factions                   - report faction status. currently only tracks Dranik Loyalists max ally (oow t2 armor)
+/factionsall                - tell all peers to report faction
+
+/missingskills              - report untrained skills
+/missingspells              - report missing spells (total or by expansion)
+
+/mgbready                   - reports if MGB is ready to use
+/count                      - report peer status (out of range or not in zone)
+
+/bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
+
+
+
+
 
 
 
@@ -108,17 +116,13 @@
 
 
 
-/factions                   - report faction status. currently only tracks Dranik Loyalists max ally (oow t2 armor)
-/factionsall                - tell all peers to report faction
 
 /playmelody <name>          - bards: play specific song set. default name is "general"
 /playmelody off             - stop melodies
 
 
-/missingskills              - report untrained skills
-/missingspells              - report missing spells (total or by expansion)
 
-/coins                      - reports coin on all peers
+
 /banker                     - summons a banker (if possible)
 /autobank, /bankall         - autobanks loot listed in Tradeskills.ini
 /autochange, /changeall     - change currencies at banker
@@ -134,7 +138,6 @@
 /shrinkgroup                - shrink group members shrink spells/clickies
 /shrinkall                  - tell all to shrink their groups
 
-/wornaugs                   - reports all worn augs and total hp/mana/endurance/ac
 /tongues                    - reports quest status for GoD Discord Skin Samples
 /coaaugs                    - reports missing CoA auguments
 /lucidshards                - reports missing Lucid shards
@@ -142,15 +145,10 @@
 /trade                      - tell peers to accept any open trades
 /handin                     - performs NPC hand-ins, see handin.lua
 /wordheal                   - clerics: cast word heal (group heal with cure effect)
-/mgbready                   - reports if MGB is ready to use
-/count                      - report peer status (out of range or not in zone)
 
 
 
 /dpw                        - MAG: distribute pet weapons
-
-
-/bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
 
 /weaponset <name>           - switch to named weapon set
 
@@ -159,7 +157,6 @@
 /bindgroup                  - binds all group members using Bind Affinity
 
 /train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
-/languages                  - report language skills for all peers
 /combineit                  - tradeskill: autocombine (uses new tradeskill window)
 
 # Looting
