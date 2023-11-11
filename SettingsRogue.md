@@ -3,7 +3,6 @@
 ```lua
 return {
     assist = {
-        type = "Melee",
         engage_at = 100,
         abilities = {
             "Backstab",
