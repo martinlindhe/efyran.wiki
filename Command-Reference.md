@@ -35,6 +35,10 @@
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
 
 
+## Quality of life features
+/restock                    - tell peers to restock food & drink from nearby merchant
+
+
 
 /gotflag                    - reports peers who got character flag
 /noflag                     - reports peers who did not get character flag
@@ -42,7 +46,6 @@
 /mana                       - tell peers to report mana %
 /weight                     - tell peers to report current weight
 /food                       - tell peers to report food & drink status
-/restock                    - tell peers to restock food & drink from nearby merchant
 
 
 
