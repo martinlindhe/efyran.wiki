@@ -9,7 +9,7 @@ return {
     },
     assist = {
         type = "Melee",
-        engage_at = 100,
+        engage_at = 98,
         abilities = {
             "Round Kick",
             "Tiger Claw",
