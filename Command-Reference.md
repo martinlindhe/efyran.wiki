@@ -78,6 +78,13 @@
 /usecorpsesummoner          - summon corpse in guild lobby
 
 
+## Cures
+/rc                         - use radiant cure
+/counters                   - report debuff counters
+
+
+
+
 
 
 
@@ -141,9 +148,6 @@
 
 
 /dpw                        - MAG: distribute pet weapons
-
-/rc                         - use radiant cure
-/counters                   - report debuff counters
 
 
 /bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
