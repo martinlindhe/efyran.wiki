@@ -123,6 +123,12 @@
 /sort, /sortall             - sorts loot listed in Tradeskills.ini (move between peers)
 ```
 
+## Exiting
+```
+/exitme, /exitall           - instantly exit
+/campall                    - camp all to desktop
+```
+
 ## Tradeskills
 ```
 /combineit                  - tradeskill: autocombine (uses new tradeskill window)
@@ -171,9 +177,6 @@
 
 
 /plon <pct>, /ploff         - toggle PL mode
-
-
-/campall                    - camp all to desktop
 
 /train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
 ```
