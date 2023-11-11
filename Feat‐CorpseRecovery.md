@@ -1,3 +1,5 @@
+IMPORTANT: For `/usecorpsesummoner` to work, you need to place plat in the bank in advance.
+
 ```
 /gathercorpses              - summon nearby corpses into a pile
 /naked                      - reports naked peers
