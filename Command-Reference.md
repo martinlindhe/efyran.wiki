@@ -35,7 +35,7 @@
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
 
 
-## Quality of life features
+## Inventory management
 /restock                    - tell peers to restock food & drink from nearby merchant
 
 
