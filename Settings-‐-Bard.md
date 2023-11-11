@@ -1,21 +1,7 @@
 ## Level 30 bard example
 
 ```lua
-local settings = {
-
-    loot = true,
-    forage = false,
-
-    weapons = {
-        main = {
-            mainhand = "Dragoon Dirk",
-            offhand = "Hand Drum",
-        },
-        pl = {
-            mainhand = "Rusty Short Sword",
-        },
-    },
-
+return {
     gems = {
         ["brd_nuke"] = 1,
         ["Chant of Battle"] = 2,
@@ -39,17 +25,9 @@ local settings = {
         },
     },
 
-    self_buffs = {
-    },
-    healing = {
-        life_support = {
-        },
-    },
-
     assist = {
         type = "Melee",
         engage_at = 98,
-
         nukes = {
             main = {
                 "brd_nuke",
@@ -60,6 +38,4 @@ local settings = {
         },
     }
 }
-
-return settings
 ```
