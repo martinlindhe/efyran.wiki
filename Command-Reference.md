@@ -94,6 +94,22 @@
 ```
 
 
+## Spells and songs
+```
+
+/medon, /medoff             - toggle auto med
+
+/dpw                        - MAG: distribute pet weapons
+
+/playmelody <name>          - BRD: play specific song set. default name is "general"
+/playmelody off             - BRD: stop melodies
+
+/wordheal                   - CLR: cast word heal (group heal with cure effect)
+
+/scribe <maxLevel>          - scribes all spells in inventory, or purchases all spells you miss from open merchant up to maxLevel
+
+```
+
 
 
 ## Reports
@@ -128,15 +144,11 @@
 
 
 
+
 ## XXX UNSORTED:
 /circleme                   - line up peers in a circle around you
 
 
-/medon, /medoff             - toggle auto med
-
-
-/playmelody <name>          - bards: play specific song set. default name is "general"
-/playmelody off             - stop melodies
 
 
 /banker                     - summons a banker (if possible)
@@ -155,15 +167,10 @@
 
 
 
-/wordheal                   - clerics: cast word heal (group heal with cure effect)
-
-
-
-/dpw                        - MAG: distribute pet weapons
 
 /weaponset <name>           - switch to named weapon set
 
-/scribe <maxLevel>          - scribes all spells in inventory, or purchases all spells you miss from open merchant up to maxLevel
+
 /campall                    - camp all peers to desktop
 /bindgroup                  - binds all group members using Bind Affinity
 
