@@ -1,9 +1,5 @@
-
-## Command Reference
-
-```
-
 ### Assisting
+```
 /assiston <filter>          - tell peers to kill current target
 /assiston ${Target.ID} <filter> - tell peers to kill spawn by ID
 /backoff <filter>           - call off assist
@@ -11,43 +7,51 @@
 /longburns
 /fullburns
 /spellset <name>            - switch currently used spell set. default set is called "main"
-
+```
 
 ## Buffs
+```
 /buffon, /buffoff           - toggle auto buffing
 /buffit                     - buff target
 /dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
 /dropinvis                  - drop invisibility on all peers in zone
-
+```
 
 ### Interacting
+```
 /hailit                     - hail/talk to nearby NPC
 /hailall                    - have all peers hail/talk to nearby NPC
 /bark <text>                - have all peers say <text> to targeted NPC
-
+```
 
 ## PBAE
+```
 /pbaeon                     - start PBAE
 /pbaeoff                    - stop PBAE
-
+```
 
 ## Following
+```
 /followon <filter>          - tell peers to follow you
 /followoff                  - tell peers to stop
 /movetome                   - tell peers to move to your location
 /clickit                    - click a "door" object to zone
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
+```
 
 
 ## Porting
+```
 /gate                       - tell peer to cast the Gate spell
 /teleportbind               - WIZ: port group to bind point using "Teleport Bind" AA
 /secondaryrecall            - WIZ/DRU: port to secondary bind
 /aetl                       - WIZ: cast AE TL spell
 /cohgroup                   - MAG: summon their group with Call of the Hero
+```
 
 
 ## Inventory management
+```
 /restock                    - tell peers to restock food & drink from nearby merchant
 /findslot <name> <filter>   - reports equipped inventory slot (eg /findslot face /only|plate chain)
 /fdi <name> <filter>        - find item by partial name and optional filter (eg /fdi crystal /only|ROG)
@@ -55,14 +59,18 @@
 /fmid <id>                  - find missing item by item ID (eg. for 'Shard of Dark Matter')
 /listclickies               - lists every clickie on current toon
 /reportclickies <filter>    - report detected auto clickes on current toon
+```
 
 
 ## Group and Raid management
+```
 /recallgroup <name>         - recalls a group/raid formation
 /disbandall                 - disband all peers from group/raids
+```
 
 
 ## Corpse recovery
+```
 /gathercorpses              - summon nearby corpses into a pile
 /naked                      - reports naked peers
 /rezit                      - rez target
@@ -70,16 +78,20 @@
 /lootmycorpse               - loot your corpse
 /lootallcorpses             - tell peers to loot their corpse
 /usecorpsesummoner          - summon corpse in guild lobby
+```
 
 
 ## Cures
+```
 /rc                         - use radiant cure
 /counters                   - report debuff counters
+```
 
 
 
 
 ## Reports
+```
 /gotflag                    - reports peers who got character flag
 /noflag                     - reports peers who did not get character flag
 
@@ -101,8 +113,7 @@
 /count                      - report peer status (out of range or not in zone)
 
 /bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
-
-
+```
 
 
 
