@@ -160,7 +160,7 @@
 
 /wornaugs                   - reports all worn augs and total hp/mana/endurance/ac
 
-/factions                   - report faction status. currently only tracks Dranik Loyalists max ally (oow t2 armor)
+/factions                   - report faction status
 /factionsall                - tell all peers to report faction
 
 /missingskills              - report untrained skills
