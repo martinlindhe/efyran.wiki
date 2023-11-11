@@ -14,6 +14,9 @@
 /spellset <name>            - switch currently used spell set. default set is called "main"
 
 
+## Buffing
+/buffon, /buffoff           - toggle auto buffing
+
 ### Interacting
 /hailit                     - hail/talk to nearby NPC
 /hailall                    - have all peers hail/talk to nearby NPC
@@ -51,7 +54,7 @@
 
 /cohgroup                   - let current mage summon their group with Call of the Hero
 
-/buffon, /buffoff           - toggle auto buffing
+
 /medon, /medoff             - toggle auto med
 /buffit                     - buff target
 /dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
