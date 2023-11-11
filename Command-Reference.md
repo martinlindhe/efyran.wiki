@@ -57,6 +57,13 @@
 /listclickies               - lists every clickie on current toon
 /reportclickies <filter>    - report detected auto clickes on current toon
 
+## Group and Raid management
+
+/recallgroup <name>         - recalls a group/raid formation
+/disbandall                 - disband all peers from group/raids
+
+
+
 
 
 ## Corpse recovery
@@ -111,8 +118,7 @@
 
 /plon <pct>, /ploff         - toggle PL mode
 
-/recallgroup <name>         - recalls a group/raid formation
-/disbandall                 - disband all peers from group/raids
+
 
 /listtasks                  - lists all active tasks
 /hastask <name>
