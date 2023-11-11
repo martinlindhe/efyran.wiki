@@ -23,7 +23,6 @@ return {
         },
     },
     assist = {
-        type = "Melee",
         stick_point = "Front",
     },
 }
