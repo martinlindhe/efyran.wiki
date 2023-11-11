@@ -1,4 +1,4 @@
-## Level 30 Wizard example
+## Level 30 Wizard example (Kunark era)
 
 ```lua
 return {
