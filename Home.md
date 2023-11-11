@@ -1,11 +1,3 @@
-Welcome to the efyran wiki!
-
-Efyran (*ee-fey-ran*) is a MacroQuest script written in Lua.
-
-The main use for efyran is to simplify the playing of EverQuest with many characters at once.
-
-## Start here
-
 Head over to the [[getting started|Getting started]] guide.
 
 ## Help, I'm stuck!
