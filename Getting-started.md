@@ -27,10 +27,7 @@ In-game, load efyran with `/lua run efyran`.
 An initial config file for the current character will be created in `D:\macroquest\config\efyran\server_class_character.lua`.
 You may want to start by looking over this config file.
 
-Hint: To reload the config file, run `/e4` (or `/e4all` for all characters).
-
 You can find class-specific config examples and more information in the following pages:
-
 
 [Bard](SettingsBard)
 [Cleric](SettingsCleric)
