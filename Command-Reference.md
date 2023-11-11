@@ -11,16 +11,14 @@
 /longburns
 /fullburns
 
+/spellset <name>            - switch currently used spell set. default set is called "main"
+
 
 ### Interacting
 /hailit                     - hail/talk to nearby NPC
 /hailall                    - have all peers hail/talk to nearby NPC
 /bark <text>                - have all peers say <text> to targeted NPC
 
-
-
-
-/spellset <name>            - switch currently used spell set. default set is called "main"
 
 
 ## PBAE
