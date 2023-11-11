@@ -15,7 +15,7 @@ Right-click the MacroQuest systray icon and `Start EQBC Server`.
 ## 4. efyran
 Download from https://github.com/martinlindhe/efyran/releases
 
-Extract the downloaded zip into `E:\macroquest\lua`, so that efyran is a sub-folder (D:\macroquest\lua\efyran).
+Extract the downloaded zip into `D:\macroquest\lua`, so that efyran is a sub-folder (`D:\macroquest\lua\efyran`).
 
 Now you are ready to run efyran!
 
