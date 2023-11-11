@@ -1,4 +1,6 @@
-## Level 30 Cleric example
+## Level 30 Cleric example.
+
+Note: This cleric uses a specific heal spell in order to preserve mana. You can replace `Healing` with `clr_heal` to auto-use the strongest heal spell you currently have.
 
 ```lua
 return {
