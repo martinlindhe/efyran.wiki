@@ -41,7 +41,7 @@
 /clickit                    - click a "door" object to zone
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
 
-/shrinkgroup                - shrink group members shrink spells/clickies
+/shrinkgroup                - shrink group members using shrink spells/clickies
 /shrinkall                  - tell all to shrink their groups
 ```
 
