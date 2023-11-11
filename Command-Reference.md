@@ -113,6 +113,10 @@
 /count                      - report peer status (out of range or not in zone)
 
 /bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
+
+/tongues                    - reports quest status for GoD Discord Skin Samples
+/coaaugs                    - reports missing CoA auguments
+/lucidshards                - reports missing Lucid shards
 ```
 
 
@@ -149,9 +153,7 @@
 /shrinkgroup                - shrink group members shrink spells/clickies
 /shrinkall                  - tell all to shrink their groups
 
-/tongues                    - reports quest status for GoD Discord Skin Samples
-/coaaugs                    - reports missing CoA auguments
-/lucidshards                - reports missing Lucid shards
+
 
 /trade                      - tell peers to accept any open trades
 /handin                     - performs NPC hand-ins, see handin.lua
