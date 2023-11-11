@@ -14,8 +14,11 @@
 /spellset <name>            - switch currently used spell set. default set is called "main"
 
 
-## Buffing
+## Buffs
 /buffon, /buffoff           - toggle auto buffing
+/buffit                     - buff target
+/dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
+/dropinvis                  - drop invisibility on all peers in zone
 
 ### Interacting
 /hailit                     - hail/talk to nearby NPC
@@ -56,9 +59,7 @@
 
 
 /medon, /medoff             - toggle auto med
-/buffit                     - buff target
-/dropbuff <name>            - drop buff from all peers in zone, partial buff name match. "all" to drop all buffs
-/dropinvis                  - drop invisibility on all peers in zone
+
 /gathercorpses              - summon nearby corpses into a pile
 /naked                      - reports naked peers
 
