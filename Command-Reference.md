@@ -160,8 +160,7 @@
 
 /wornaugs                   - reports all worn augs and total hp/mana/endurance/ac
 
-/factions                   - report faction status
-/factionsall                - tell all peers to report faction
+/factions, /factionsall     - report faction status
 
 /missingskills              - report untrained skills
 /missingspells <expac>      - report missing spells (total or by expansion)
