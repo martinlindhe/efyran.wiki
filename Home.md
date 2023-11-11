@@ -1,6 +1,6 @@
 Welcome to the efyran wiki!
 
-Efyran (*ee-fey-ran*) is a [MacroQuest](https://github.com/macroquest/macroquest/releases) multiboxing script written in Lua.
+Efyran (*ee-fey-ran*) is a MacroQuest script written in Lua.
 
 The main use for efyran is to simplify the playing of EverQuest with many characters at once.
 
