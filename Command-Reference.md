@@ -18,6 +18,7 @@
 /food                       - tell peers to report food & drink status
 /restock                    - tell peers to restock food & drink from nearby merchant
 
+## Following related
 /followon <filter>          - tell peers to follow you
 /followoff                  - tell peers to stop
 /movetome                   - tell peers to move to your location
