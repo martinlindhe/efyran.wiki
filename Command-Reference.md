@@ -25,12 +25,10 @@
 /clickit                    - click a "door" object to zone
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
 
-/hailit                     - hail/talk to nearby NPC
-/hailall                    - have all peers hail/talk to nearby NPC
+
+
 /gotflag                    - reports peers who got character flag
 /noflag                     - reports peers who did not get character flag
-/bark <text>                - have all peers say <text> to targeted NPC
-
 
 /mana                       - tell peers to report mana %
 /weight                     - tell peers to report current weight
