@@ -22,6 +22,9 @@
 /hailit                     - hail/talk to nearby NPC
 /hailall                    - have all peers hail/talk to nearby NPC
 /bark <text>                - have all peers say <text> to targeted NPC
+
+/trade                      - tell peers to accept any open trades
+/handin                     - performs NPC hand-ins, see handin.lua
 ```
 
 ## PBAE
@@ -122,20 +125,15 @@
 
 
 
-
+## XXX UNSORTED:
 /circleme                   - line up peers in a circle around you
-
 
 
 /medon, /medoff             - toggle auto med
 
 
-
-
 /playmelody <name>          - bards: play specific song set. default name is "general"
 /playmelody off             - stop melodies
-
-
 
 
 /banker                     - summons a banker (if possible)
@@ -155,8 +153,7 @@
 
 
 
-/trade                      - tell peers to accept any open trades
-/handin                     - performs NPC hand-ins, see handin.lua
+
 /wordheal                   - clerics: cast word heal (group heal with cure effect)
 
 
