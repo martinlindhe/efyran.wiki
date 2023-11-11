@@ -7,12 +7,21 @@
 /assiston <filter>          - tell peers to kill current target
 /assiston ${Target.ID} <filter> - tell peers to kill spawn by ID
 /backoff <filter>           - call off assist
-
-/spellset <name>            - switch currently used spell set. default set is called "main"
-
 /quickburns
 /longburns
 /fullburns
+
+
+### Interacting
+/hailit                     - hail/talk to nearby NPC
+/hailall                    - have all peers hail/talk to nearby NPC
+/bark <text>                - have all peers say <text> to targeted NPC
+
+
+
+
+/spellset <name>            - switch currently used spell set. default set is called "main"
+
 
 ## PBAE
 /pbaeon                     - start PBAE
