@@ -169,7 +169,8 @@
 /mgbready                   - reports if MGB is ready to use
 /count                      - report peer status (out of range or not in zone)
 
-/bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
+/bonusxpactive              - report status on Lesson of the Devoted / XP potions
+/bonusxpready               - reports who is ready to use bonus XP abilities (veteran AA or potions)
 
 /tongues                    - reports quest status for GoD Discord Skin Samples
 /coaaugs                    - reports missing CoA auguments
