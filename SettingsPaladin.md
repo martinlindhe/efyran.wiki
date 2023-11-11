@@ -24,6 +24,7 @@ return {
     },
     assist = {
         type = "Melee",
+        engage_at = 100,
         stick_point = "Front",
     },
 }
