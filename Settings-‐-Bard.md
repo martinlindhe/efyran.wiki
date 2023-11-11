@@ -1,4 +1,4 @@
-## Level 30 bard example
+## Level 30 Bard example
 
 ```lua
 return {
