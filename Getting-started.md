@@ -8,16 +8,16 @@ Meshes for MQ2Nav. Can be downloaded from https://mqmesh.com/ and should be extr
 
 Hint: You can skip this step by forcing the use of MQ2AdvPath instead by setting the server config in `D:\macroquest\config\efyran\server__Server Settings.lua` to `followMode = "MQ2AdvPath"`.
 
-## 3. efyran
+## 3. EQBC
+
+Right-click the MacroQuest systray icon and `Start EQBC Server`.
+
+## 4. efyran
 Download from https://github.com/martinlindhe/efyran/releases
 
 Extract the downloaded zip into `E:\macroquest\lua`, so that efyran is a sub-folder (D:\macroquest\lua\efyran).
 
 Now you are ready to run efyran!
-
-## 4. EQBC
-
-Right-click the MacroQuest systray icon and `Start EQBC Server`.
 
 ## 5. Launching
 In-game, load efyran with `/lua run efyran`.
