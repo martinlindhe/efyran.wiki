@@ -1,4 +1,4 @@
-## Level 30 Bard example
+## Level 30 Bard example (Kunark era)
 
 ```lua
 return {
