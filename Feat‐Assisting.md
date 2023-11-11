@@ -6,4 +6,7 @@
 /quickburns
 /longburns
 /fullburns
+
+
+/spellset <name>            - switch currently used spell set. default set is called "main"
 ```
