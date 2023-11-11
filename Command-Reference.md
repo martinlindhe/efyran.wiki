@@ -110,7 +110,7 @@
 
 ## Looting
 ```
-/looton, /lootoff           - toggle autoloot (non-persistent. Use peer `settings.loot = true` to make it permanent)
+/looton, /lootoff           - toggle autoloot (non-persistent. Use peer settings `loot = true` to make it permanent)
 /doloot                     - manually trigger autoloot on this peer
 /setdestroyitem             - mark item on cursor for auto-destroy
 /setsellitem                - mark item on cursor for auto-sell
