@@ -40,6 +40,7 @@
 /movetome                   - tell peers to move to your location
 /clickit                    - click a "door" object to zone
 /rtz                        - run to zone. face zoneline and run /rtz to instruct bots to run forward in your direction
+/circleme                   - line up peers in a circle around you
 
 /shrinkgroup                - shrink group members using shrink spells/clickies
 /shrinkall                  - tell all to shrink their groups
@@ -173,9 +174,6 @@
 
 ## XXX UNSORTED
 ```
-/circleme                   - line up peers in a circle around you
-
-
 /plon <pct>, /ploff         - toggle PL mode
 
 /train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
