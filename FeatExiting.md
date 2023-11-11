@@ -5,4 +5,4 @@
 ```
 
 
-`/exitme` will not save some settings, like current UI window positions and visibility, while /campall will.
+`/exitme` will not save some settings, like current UI window positions and visibility, while `/campall` will.
