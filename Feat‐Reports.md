@@ -24,4 +24,8 @@ Various commands that tell all connected peers to report status.
 /count                      - report peer status (out of range or not in zone)
 
 /bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
+
+/tongues                    - reports quest status for GoD Discord Skin Samples
+/coaaugs                    - reports missing CoA auguments
+/lucidshards                - reports missing Lucid shards
 ```
