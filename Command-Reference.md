@@ -44,6 +44,7 @@
 /gate                       - tell peer to cast the Gate spell
 /teleportbind               - WIZ: port group to bind point using "Teleport Bind" AA
 /secondaryrecall            - WIZ/DRU: port to secondary bind
+/aetl                       - WIZ: cast AE TL spell
 /cohgroup                   - MAG: summon their group with Call of the Hero
 
 
@@ -141,7 +142,6 @@
 /trade                      - tell peers to accept any open trades
 /handin                     - performs NPC hand-ins, see handin.lua
 /wordheal                   - clerics: cast word heal (group heal with cure effect)
-/aetl                       - wizard: cast AE TL spell
 /mgbready                   - reports if MGB is ready to use
 /count                      - report peer status (out of range or not in zone)
 
