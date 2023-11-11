@@ -17,7 +17,7 @@
 /dropinvis                  - drop invisibility on all peers in zone
 ```
 
-### Interacting
+### Interact
 ```
 /hailit                     - hail/talk to nearby NPC
 /hailall                    - have all peers hail/talk to nearby NPC
