@@ -9,4 +9,5 @@
 
 
 /spellset <name>            - switch currently used spell set. default set is called "main"
+/weaponset <name>           - switch to named weapon set
 ```
