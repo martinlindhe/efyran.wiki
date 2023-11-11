@@ -1,6 +1,9 @@
 ```
 /assiston <filter>          - tell peers to kill current target
-/assiston ${Target.ID} <filter> - tell peers to kill spawn by ID
+/assiston <id> <filter> - tell peers to kill spawn by ID
+
+    Example hotkey: `/assiston ${Target.ID} /only|tanks melee`
+
 /backoff <filter>           - call off assist
 
 /quickburns
