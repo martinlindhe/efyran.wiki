@@ -27,7 +27,8 @@ Hint: To reload the config file, run `/e4` (or `/e4all` for all characters).
 
 You can find class-specific config examples and more information in the following pages:
 
-[[ExampleBard]]
+[Settings-Bard](Bard)
+
 [[ExampleCleric]]
 [[ExamplePaladin]]
 [[ExampleRogue]]
