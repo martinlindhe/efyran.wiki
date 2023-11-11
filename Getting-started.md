@@ -1,8 +1,16 @@
-In order to get up and running you need the following:
+In order to get up and running you need to do the following:
 
-1. A recent enough MacroQuest build (Nov 9, 2023 release or newer), from [MacroQuest releases](https://github.com/macroquest/macroquest/releases)
+1. A recent enough MacroQuest build (Nov 9, 2023 release or newer), from [MacroQuest releases](https://github.com/macroquest/macroquest/releases) and required dependencies for it (https://aka.ms/vs/17/release/vc_redist.x86.exe).
 
 2. Optional: Meshes for MQ2Nav. Can be downloaded from https://mqmesh.com/
+Hint: You can skip this step by forcing the use of MQ2AdvPath instead by setting the server config in `D:\macroquest\config\efyran\server__Server Settings.lua` to `followMode = "MQ2AdvPath"`.
 
 3. efyran itself. Download from https://github.com/martinlindhe/efyran/releases
 
+4. Extract efyran into your macroquest lua folder, so that efyran is a sub-folder (D:\macroquest\lua\efyran).
+
+5. In-game, load efyran with `/lua run efyran`.
+
+6. An initial config file for the current character will be created in `D:\macroquest\config\efyran\server_class_character.lua`. You may want to start by looking over this config file.
+
+Hint: To reload the config file, run `/e4` (or `/e4all` for all characters).
