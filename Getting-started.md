@@ -1,4 +1,4 @@
-In order to get up and running you need to do the following
+In the steps below, you should substitute the example path `D:\macroquest` for your actual macroquest root folder.
 
 ## 1. MacroQuest
 A recent enough MacroQuest build (Nov 9, 2023 release or newer), from [MacroQuest releases](https://github.com/macroquest/macroquest/releases) and required dependencies for it (https://aka.ms/vs/17/release/vc_redist.x86.exe).
