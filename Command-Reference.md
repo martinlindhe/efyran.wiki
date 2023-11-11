@@ -26,10 +26,11 @@
 /bark <text>                - have all peers say <text> to targeted NPC
 
 
-
 ## PBAE
 /pbaeon                     - start PBAE
 /pbaeoff                    - stop PBAE
+
+
 
 ## Following
 /followon <filter>          - tell peers to follow you
@@ -40,12 +41,10 @@
 
 
 ## Porting
-
 /gate                       - tell peer to cast the Gate spell
 /teleportbind               - WIZ: port group to bind point using "Teleport Bind" AA
 /secondaryrecall            - WIZ/DRU: port to secondary bind
 /cohgroup                   - MAG: summon their group with Call of the Hero
-
 
 
 ## Inventory management
@@ -57,6 +56,20 @@
 
 /listclickies               - lists every clickie on current toon
 /reportclickies <filter>    - report detected auto clickes on current toon
+
+
+
+## Corpse recovery
+/gathercorpses              - summon nearby corpses into a pile
+/naked                      - reports naked peers
+
+/rezit                      - rez target
+/aerez                      - perform ae rez
+
+/lootmycorpse               - loot your corpse
+/lootallcorpses             - tell peers to loot their corpse
+/usecorpsesummoner          - summon corpse in guild lobby
+
 
 
 
@@ -78,8 +91,7 @@
 
 /medon, /medoff             - toggle auto med
 
-/gathercorpses              - summon nearby corpses into a pile
-/naked                      - reports naked peers
+
 
 /factions                   - report faction status. currently only tracks Dranik Loyalists max ally (oow t2 armor)
 /factionsall                - tell all peers to report faction
@@ -120,17 +132,13 @@
 /mgbready                   - reports if MGB is ready to use
 /count                      - report peer status (out of range or not in zone)
 
-/rezit                      - rez target
-/aerez                      - perform ae rez
+
 
 /dpw                        - MAG: distribute pet weapons
 
 /rc                         - use radiant cure
 /counters                   - report debuff counters
 
-/lootmycorpse               - loot your corpse
-/lootallcorpses             - tell peers to loot their corpse
-/usecorpsesummoner          - summon corpse in guild lobby
 
 /bonusxpactive, /bonusxpready - report status on Lesson of the Devoted / XP potions
 
