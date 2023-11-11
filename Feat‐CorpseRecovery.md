@@ -1,4 +1,4 @@
-IMPORTANT: For `/usecorpsesummoner` to work, you need to place plat in the bank in advance.
+IMPORTANT: For `/usecorpsesummoner` to work, you need to place plat in the bank in advance. See https://github.com/martinlindhe/efyran/issues/32
 
 ```
 /gathercorpses              - summon nearby corpses into a pile
