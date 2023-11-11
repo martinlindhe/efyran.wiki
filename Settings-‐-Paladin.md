@@ -1,4 +1,4 @@
-## Level 30 example
+## Level 30 Paladin example
 
 ```lua
 return {
