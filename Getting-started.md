@@ -20,7 +20,7 @@ Extract the downloaded zip into `E:\macroquest\lua`, so that efyran is a sub-fol
 Now you are ready to run efyran!
 
 ## 5. Launching
-In-game, load efyran with `/lua run efyran`.
+In-game, load efyran with `/lua run efyran`
 
 ![efyran_started](https://github.com/martinlindhe/efyran/assets/181531/2063ea32-50da-4ca3-8b83-9d75a34be18d)
 
