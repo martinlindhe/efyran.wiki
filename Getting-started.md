@@ -48,4 +48,4 @@ Add some socials to simplify control:
 /hotbutton BACKOFF 18 /backoff
 ```
 
-See [Command Reference](https://github.com/martinlindhe/efyran/wiki/Command-Reference) for more commands.
+See [Command Reference] for more commands.
