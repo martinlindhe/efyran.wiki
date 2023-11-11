@@ -24,7 +24,6 @@ return {
             "brd_runspeed",
         },
     },
-
     assist = {
         type = "Melee",
         engage_at = 98,
