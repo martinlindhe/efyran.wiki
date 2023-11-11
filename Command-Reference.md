@@ -53,6 +53,7 @@
 /secondaryrecall            - WIZ/DRU: port to secondary bind
 /aetl                       - WIZ: cast AE TL spell
 /cohgroup                   - MAG: summon their group with Call of the Hero
+/bindgroup, /bindall        - binds group members using Bind Affinity
 ```
 
 
@@ -177,7 +178,6 @@
 
 
 /campall                    - camp all peers to desktop
-/bindgroup                  - binds all group members using Bind Affinity
 
 /train <skill>              - train skill [language, begging, alcohol, spells, songs, hide, feign]
 /combineit                  - tradeskill: autocombine (uses new tradeskill window)
